@@ -20,7 +20,7 @@
   "compatibility_date": "2026-08-04",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
-  "preview_urls": false, "observability": { "enabled": true },
+  "preview_urls": true, "observability": { "enabled": true },
   "keep_vars": true,
   "assets": {
     "directory": "./dist",
